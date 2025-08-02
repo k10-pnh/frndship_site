@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Harshal — Forever Us 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(to top right, #ffe0ec, #ffc3a0);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 100vh;
+      padding: 20px;
+      transition: all 0.4s ease-in-out;
+    }
+
+    .container {
+      max-width: 700px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      padding: 30px 20px;
+      border-radius: 25px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+      animation: fadeIn 1s ease;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.8rem;
+      color: #fff;
+      text-shadow: 1px 1px 4px #ff6f91;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: black;
+    }
+
+    button {
+      margin-top: 25px;
+      background-color: #fff;
+      color: #ff5e78;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+      background-color: #ffe0ec;
+    }
+
+    .hidden { display: none; }
+
+    .images {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 20px;
+      gap: 10px;
+    }
+
+    .images img {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .ending {
+      font-family: 'Great Vibes', cursive;
+      font-size: 1.6rem;
+      margin-top: 30px;
+      color: #ffeef2;
+      text-shadow: 1px 1px 5px #ff5e78;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 2.3rem; }
+      p { font-size: 1rem; }
+      .images img { width: 100px; height: 100px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- STAGE 1 -->
+  <div id="stage1" class="container">
+    <h1>Happy Friendship Day Harshal <br>My Forever  💖</h1>
+    <button onclick="goToStage(2)">Next 💌</button>
+  </div>
+
+  <!-- STAGE 2 -->
+  <div id="stage2" class="container hidden">
+    <h1>To My Forever, My Love</h1>
+    <p>
+      Happy Friendship Day, Harshal 💖<br>
+Tum sirf mere boyfriend nahi ho,<br>
+tum meri zindagi ka sabse haseen hissa ho.<br>
+Dosti mein jo pyaar chhupa hai,<br>
+us pyaar mein hi meri duniya basa li hai maine.<br>
+I’m thankful every single day… for you, for us, and for the bond we share — beyond love, beyond time.<br>
+Tere saath bitaye har pal mein dosti bhi hai, mohabbat bhi hai.<br>
+Tum meri zindagi ke wo haseen lamhe ho jise har roz jeena chahti hoon.<br>
+
+Let’s walk together — as best friends, as lovers, as soulmates — till forever ends. <br>
+  Pyaar toh sab karte hain,<br>
+lekin dosti mein chhupi mohabbat sirf kuch log hi samajh paate hain<br>
+Tumhari muskurahat, tumhari care, tumhara hona — sab kuch perfect lagta hai.<br>
+Happy Friendship Day to the one I want to grow old with <br> 
+"Tum ho toh sab kuch hai — mera pyaar, mera dost, mera har haal 💘"<br>
+
+"Har pal tere saath dosti ka nasha chadha rehta hai..."<br>
+
+"Na doori chahiye, na faasla... sirf tera saath chahiye — forever."<br>
+</p>
+    <button onclick="goToStage(3)">Show Our Memories 📸</button>
+  </div>
+
+  <!-- STAGE 3 -->
+  <div id="stage3" class="container hidden">
+    <h1>mine all time favourite <br)
+    it's uhhh </h1>
+    <div class="images">
+      <!-- Replace these with your real couple photos -->
+      <img src="h1.jpg" alt="h1">
+      
+      <img src="h4.jpg" alt="h4">
+      <img src="h6.jpg" alt="h6">
+       <img src="h7.jpg" alt="h7">
+    </div>
+    <div class="ending">I love you forever and ever... 💘</div>
+  </div>
+
+  <script>
+    function goToStage(n) {
+      for (let i = 1; i <= 3; i++) {
+        document.getElementById('stage' + i).classList.add('hidden');
+      }
+      document.getElementById('stage' + n).classList.remove('hidden');
+    }
+  </script>
+
+</body>
+</html>
